@@ -1,9 +1,9 @@
+import fc from 'fast-check';
+
 import assert from 'node:assert/strict';
 import { createServer, Server } from 'node:http';
 import { AddressInfo } from 'node:net';
 import { after, before, describe, it, mock } from 'node:test';
-
-import fc from 'fast-check';
 
 import {
   createNameLookup,
