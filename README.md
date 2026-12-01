@@ -8,6 +8,7 @@
 
 - [`möbius`](#möbius)
   - [About](#about)
+  - [Quickstart](#quickstart)
   - [Features](#features)
   - [Requirements](#requirements)
   - [Documentation](#documentation)
@@ -20,6 +21,27 @@
 ## About
 
 Möbius is a color palette generation tool designed for developers and designers who need quick, consistent, and attractive color schemes. It supports a wide variety of palette types and exports color data in multiple formats - RGB, HSL, LAB, CMYK, and more - making it ideal for both web design and data visualization.
+
+## Quickstart
+
+```shell
+npm i --save @phun-ky/moebius
+```
+
+```ts
+import Moebius from '@phun-ky/moebius';
+
+const { MoebiusColor, MoebiusPalettes } = await Moebius();
+
+const palette = new MoebiusPalettes({
+  baseColor: new MoebiusColor('#1e90ff'),
+  secondaryColor: new MoebiusColor('#ff9900')
+});
+
+console.log(palette.colors.interpolate); // ['#1e90ff', '#9284fb', ...]
+```
+
+For palette types, options, color names and the full API, see the documentation at [möbius.dev](https://möbius.dev).
 
 ## Features
 
