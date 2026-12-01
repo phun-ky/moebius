@@ -55,7 +55,7 @@ Defined in: [types/index.ts:175](https://github.com/phun-ky/moebius/blob/main/sr
 ### divergentColor?
 
 ```ts
-optional divergentColor?: MoebiusColorValueHexType;
+divergentColor?: MoebiusColorValueHexType;
 ```
 
 Defined in: [types/index.ts:171](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L171)
@@ -85,7 +85,7 @@ Defined in: [types/index.ts:176](https://github.com/phun-ky/moebius/blob/main/sr
 ### numberOfColors?
 
 ```ts
-optional numberOfColors?: number;
+numberOfColors?: number;
 ```
 
 Defined in: [types/index.ts:179](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L179)

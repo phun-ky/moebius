@@ -28,9 +28,7 @@ Defined in: [classes/MoebiusColor.ts:40](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.cmyk;
-```
+`MoebiusColorInterface.cmyk`
 
 ---
 
@@ -44,9 +42,7 @@ Defined in: [classes/MoebiusColor.ts:27](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.color;
-```
+`MoebiusColorInterface.color`
 
 ---
 
@@ -60,9 +56,7 @@ Defined in: [classes/MoebiusColor.ts:29](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hex;
-```
+`MoebiusColorInterface.hex`
 
 ---
 
@@ -76,9 +70,7 @@ Defined in: [classes/MoebiusColor.ts:38](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hsi;
-```
+`MoebiusColorInterface.hsi`
 
 ---
 
@@ -92,9 +84,7 @@ Defined in: [classes/MoebiusColor.ts:31](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hsl;
-```
+`MoebiusColorInterface.hsl`
 
 ---
 
@@ -108,9 +98,7 @@ Defined in: [classes/MoebiusColor.ts:42](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hslFloat;
-```
+`MoebiusColorInterface.hslFloat`
 
 ---
 
@@ -124,9 +112,7 @@ Defined in: [classes/MoebiusColor.ts:33](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hsv;
-```
+`MoebiusColorInterface.hsv`
 
 ---
 
@@ -140,9 +126,7 @@ Defined in: [classes/MoebiusColor.ts:32](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.hwb;
-```
+`MoebiusColorInterface.hwb`
 
 ---
 
@@ -156,9 +140,7 @@ Defined in: [classes/MoebiusColor.ts:34](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.lab;
-```
+`MoebiusColorInterface.lab`
 
 ---
 
@@ -172,9 +154,7 @@ Defined in: [classes/MoebiusColor.ts:36](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.lch;
-```
+`MoebiusColorInterface.lch`
 
 ---
 
@@ -188,9 +168,7 @@ Defined in: [classes/MoebiusColor.ts:28](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.name;
-```
+`MoebiusColorInterface.name`
 
 ---
 
@@ -204,9 +182,7 @@ Defined in: [classes/MoebiusColor.ts:39](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.oklab;
-```
+`MoebiusColorInterface.oklab`
 
 ---
 
@@ -220,9 +196,7 @@ Defined in: [classes/MoebiusColor.ts:37](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.oklch;
-```
+`MoebiusColorInterface.oklch`
 
 ---
 
@@ -236,9 +210,7 @@ Defined in: [classes/MoebiusColor.ts:30](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.rgb;
-```
+`MoebiusColorInterface.rgb`
 
 ---
 
@@ -252,9 +224,7 @@ Defined in: [classes/MoebiusColor.ts:41](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.rgbFloat;
-```
+`MoebiusColorInterface.rgbFloat`
 
 ---
 
@@ -268,9 +238,7 @@ Defined in: [classes/MoebiusColor.ts:35](https://github.com/phun-ky/moebius/blob
 
 #### Implementation of
 
-```ts
-MoebiusColorInterface.xyz;
-```
+`MoebiusColorInterface.xyz`
 
 ## Methods
 
