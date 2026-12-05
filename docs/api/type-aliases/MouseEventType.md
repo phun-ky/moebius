@@ -22,6 +22,14 @@ Defined in: [types/index.ts:291](https://github.com/phun-ky/moebius/blob/main/sr
 
 Represents the mouse event object for an element.
 
+## Type Parameters
+
+### T
+
+`T`
+
+Type of the element used as a target.
+
 ## Type Declaration
 
 ### currentTarget
@@ -43,13 +51,13 @@ documentElement: HTMLElement;
 ### offsetX?
 
 ```ts
-optional offsetX?: number;
+offsetX?: number;
 ```
 
 ### offsetY?
 
 ```ts
-optional offsetY?: number;
+offsetY?: number;
 ```
 
 ### target
@@ -69,7 +77,7 @@ target: T & {
 ##### files?
 
 ```ts
-optional files?:
+files?:
   | FileList
   | null;
 ```
@@ -89,13 +97,5 @@ parentElement: Element | null;
 ##### value?
 
 ```ts
-optional value?: string | null;
+value?: string | null;
 ```
-
-## Type Parameters
-
-### T
-
-`T`
-
-Type of the element used as a target.

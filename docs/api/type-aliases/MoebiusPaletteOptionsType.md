@@ -38,7 +38,7 @@ Defined in: [types/index.ts:153](https://github.com/phun-ky/moebius/blob/main/sr
 ### bezier?
 
 ```ts
-optional bezier?: boolean;
+bezier?: boolean;
 ```
 
 Defined in: [types/index.ts:157](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L157)
@@ -48,7 +48,7 @@ Defined in: [types/index.ts:157](https://github.com/phun-ky/moebius/blob/main/sr
 ### colorScaleMode?
 
 ```ts
-optional colorScaleMode?: MoebiusInterpolationMode;
+colorScaleMode?: MoebiusInterpolationMode;
 ```
 
 Defined in: [types/index.ts:161](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L161)
@@ -58,7 +58,7 @@ Defined in: [types/index.ts:161](https://github.com/phun-ky/moebius/blob/main/sr
 ### correctLightness?
 
 ```ts
-optional correctLightness?: boolean;
+correctLightness?: boolean;
 ```
 
 Defined in: [types/index.ts:159](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L159)
@@ -68,7 +68,7 @@ Defined in: [types/index.ts:159](https://github.com/phun-ky/moebius/blob/main/sr
 ### divergentColor?
 
 ```ts
-optional divergentColor?: MoebiusColorValueHexType;
+divergentColor?: MoebiusColorValueHexType;
 ```
 
 Defined in: [types/index.ts:155](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L155)
@@ -78,7 +78,7 @@ Defined in: [types/index.ts:155](https://github.com/phun-ky/moebius/blob/main/sr
 ### diverging?
 
 ```ts
-optional diverging?: boolean;
+diverging?: boolean;
 ```
 
 Defined in: [types/index.ts:156](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L156)
@@ -88,7 +88,7 @@ Defined in: [types/index.ts:156](https://github.com/phun-ky/moebius/blob/main/sr
 ### divergingColor?
 
 ```ts
-optional divergingColor?: string;
+divergingColor?: string;
 ```
 
 Defined in: [types/index.ts:162](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L162)
@@ -98,7 +98,7 @@ Defined in: [types/index.ts:162](https://github.com/phun-ky/moebius/blob/main/sr
 ### noDuplicates?
 
 ```ts
-optional noDuplicates?: boolean;
+noDuplicates?: boolean;
 ```
 
 Defined in: [types/index.ts:160](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L160)
@@ -108,7 +108,7 @@ Defined in: [types/index.ts:160](https://github.com/phun-ky/moebius/blob/main/sr
 ### numberOfColors?
 
 ```ts
-optional numberOfColors?: number;
+numberOfColors?: number;
 ```
 
 Defined in: [types/index.ts:164](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L164)
@@ -118,7 +118,7 @@ Defined in: [types/index.ts:164](https://github.com/phun-ky/moebius/blob/main/sr
 ### randomOffset?
 
 ```ts
-optional randomOffset?: boolean;
+randomOffset?: boolean;
 ```
 
 Defined in: [types/index.ts:158](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L158)
@@ -128,7 +128,7 @@ Defined in: [types/index.ts:158](https://github.com/phun-ky/moebius/blob/main/sr
 ### reverseDirection?
 
 ```ts
-optional reverseDirection?: boolean;
+reverseDirection?: boolean;
 ```
 
 Defined in: [types/index.ts:163](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L163)

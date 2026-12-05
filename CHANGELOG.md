@@ -1,5 +1,39 @@
 # Changelog
 
+## [2.3.1](https://github.com/phun-ky/moebius/compare/2.3.0...2.3.1) (2026-12-01)
+
+### Tasks
+
+* 🤖 build with strict TypeScript ([b446237](https://github.com/phun-ky/moebius/commit/b446237c3c2ef01b50b6b224503ca0ebb02913cb)), references [#212](https://github.com/phun-ky/moebius/issues/212)
+* 🤖 bump the minor-and-patch group across 1 directory with 3 updates ([35dd751](https://github.com/phun-ky/moebius/commit/35dd751115b561f99dd28b530737156335c030e5))
+* 🤖 bump the minor-and-patch group across 1 directory with 8 updates ([8709860](https://github.com/phun-ky/moebius/commit/8709860b91bb28e7bdd3723307805b7cb206bfab))
+* 🤖 bump the minor-and-patch group with 5 updates ([00ee830](https://github.com/phun-ky/moebius/commit/00ee83083f2b2da2cf83fba46b0bf049a9977688))
+* 🤖 clear dependency advisories flagged by Scorecard ([e435caf](https://github.com/phun-ky/moebius/commit/e435cafc6fd380f7bad3cbcef510776125d9561f))
+* 🤖 clear the development dependency alerts ([8d920ba](https://github.com/phun-ky/moebius/commit/8d920ba7d67dc0ec9925598b7b986a9c3704b126)), references [#213](https://github.com/phun-ky/moebius/issues/213)
+* 🤖 commit new API pages in the release commit ([0ddebe8](https://github.com/phun-ky/moebius/commit/0ddebe8b5baf74efc3817a0dab280e1131852744)), references [#222](https://github.com/phun-ky/moebius/issues/222)
+* 🤖 mark achieve_passing as Met ([31c277a](https://github.com/phun-ky/moebius/commit/31c277a47befa93550f5099cc38f2a73d5c8f668))
+* 🤖 only ignore advisories present in the lockfile ([44b50b8](https://github.com/phun-ky/moebius/commit/44b50b8e95c8c20b8bfce4cb6c3b132e02abdf74))
+* 🤖 render release banners, and add the 2.0 set ([b6aa3ed](https://github.com/phun-ky/moebius/commit/b6aa3ed979c08b7f5909481b35b55a1f5d4185f8))
+* 🤖 use an HTTPS repository URL ([6cfb231](https://github.com/phun-ky/moebius/commit/6cfb231c90dfa780ab57a7eb6537b6250905f94f)), references [#135](https://github.com/phun-ky/moebius/issues/135) [#212](https://github.com/phun-ky/moebius/issues/212)
+
+### Documentation
+
+* ✏️ add governance and roadmap, and document development ([bbf8ba6](https://github.com/phun-ky/moebius/commit/bbf8ba64402c4c2d573791f10429f35b347edb2a)), references [#181](https://github.com/phun-ky/moebius/issues/181)
+* ✏️ add the API pages for the types exported in 2.3.0 ([e905044](https://github.com/phun-ky/moebius/commit/e9050442e833fb8e9f56214332c916ab811e8409)), references [#222](https://github.com/phun-ky/moebius/issues/222)
+* ✏️ add the OpenSSF Best Practices and Scorecard badges ([47abf11](https://github.com/phun-ky/moebius/commit/47abf11c6cb722f35e1970574c3ca6f8ddd33e01)), references [#182](https://github.com/phun-ky/moebius/issues/182)
+* ✏️ favicon, sitemap and self-hosted social image for the docs site ([36d053c](https://github.com/phun-ky/moebius/commit/36d053c7c09b272c66bbb56a6749ee9afc0ec91f)), references [#214](https://github.com/phun-ky/moebius/issues/214)
+* ✏️ keep the OpenSSF Best Practices answers in the repository ([4b1d61a](https://github.com/phun-ky/moebius/commit/4b1d61af301d428e48fa968c7474bdc994cfd187)), references [#182](https://github.com/phun-ky/moebius/issues/182)
+* ✏️ README: add a quickstart ([f82feb8](https://github.com/phun-ky/moebius/commit/f82feb8f5b9f48a3ec745318e1f69783ccb0ec5b))
+* ✏️ README: drop the Ukraine note ([7e6f81d](https://github.com/phun-ky/moebius/commit/7e6f81d69f1e8e9833439884eea9389c4674c420))
+* ✏️ rewrite the security policy and add security insights ([dc93c0e](https://github.com/phun-ky/moebius/commit/dc93c0ea13ff70c862f3a0c30df11b17631fe70d)), references [#180](https://github.com/phun-ky/moebius/issues/180)
+* ✏️ say where breaking changes for the next major go ([4afe28f](https://github.com/phun-ky/moebius/commit/4afe28f0e9cf19dfa048691c9eb188399bb35e04)), references [#215](https://github.com/phun-ky/moebius/issues/215)
+* ✏️ say which check catches vulnerabilities in the bundled libraries ([e287b57](https://github.com/phun-ky/moebius/commit/e287b57037d7787c8fc60ed6ec02ac9967ba05c4)), references [#180](https://github.com/phun-ky/moebius/issues/180)
+* ✏️ stop the docs sidebar collapsing between 1440 and 1919 px ([d0993f8](https://github.com/phun-ky/moebius/commit/d0993f8129073e4dfa981cd7a7ebf072c2aa659c)), references [#224](https://github.com/phun-ky/moebius/issues/224)
+
+### Bug
+
+* **deps:** update cross-spawn to 7.1.2 for GHSA-ghv9-86vm-4v8m ([9a73996](https://github.com/phun-ky/moebius/commit/9a739961d9c05bae87de7f85526272ba7d028f6a))
+
 ## [2.3.0](https://github.com/phun-ky/moebius/compare/2.2.5...2.3.0) (2026-10-23)
 
 ### Documentation
