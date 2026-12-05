@@ -25,6 +25,7 @@ describe('uniqueID', () => {
 
   it('should generate different identifiers when the random values differ', (t) => {
     const values = [0.1, 0.2];
+
     let index = 0;
 
     t.mock.method(Math, 'random', () => values[index++]);
