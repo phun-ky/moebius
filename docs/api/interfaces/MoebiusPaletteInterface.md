@@ -41,7 +41,7 @@ Defined in: [types/index.ts:100](https://github.com/phun-ky/moebius/blob/main/sr
 ### colors?
 
 ```ts
-optional colors?: MoebiusPaletteColorsInterface;
+colors?: MoebiusPaletteColorsInterface;
 ```
 
 Defined in: [types/index.ts:102](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L102)
@@ -81,7 +81,7 @@ Defined in: [types/index.ts:101](https://github.com/phun-ky/moebius/blob/main/sr
 ### themes?
 
 ```ts
-optional themes?: MoebiusThemeColorsInterface;
+themes?: MoebiusThemeColorsInterface;
 ```
 
 Defined in: [types/index.ts:103](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L103)

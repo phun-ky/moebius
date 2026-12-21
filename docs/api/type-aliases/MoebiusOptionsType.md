@@ -17,7 +17,7 @@ Options for `Moebius()`.
 ### colorNames?
 
 ```ts
-optional colorNames?: MoebiusColorNamesType | false;
+colorNames?: MoebiusColorNamesType | false;
 ```
 
 Defined in: [types/index.ts:77](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L77)

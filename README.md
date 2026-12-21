@@ -8,6 +8,7 @@
 
 - [`möbius`](#möbius)
   - [About](#about)
+  - [Quickstart](#quickstart)
   - [Features](#features)
   - [Requirements](#requirements)
   - [Documentation](#documentation)
@@ -20,6 +21,27 @@
 ## About
 
 Möbius is a color palette generation tool designed for developers and designers who need quick, consistent, and attractive color schemes. It supports a wide variety of palette types and exports color data in multiple formats - RGB, HSL, LAB, CMYK, and more - making it ideal for both web design and data visualization.
+
+## Quickstart
+
+```shell
+npm i --save @phun-ky/moebius
+```
+
+```ts
+import Moebius from '@phun-ky/moebius';
+
+const { MoebiusColor, MoebiusPalettes } = await Moebius();
+
+const palette = new MoebiusPalettes({
+  baseColor: new MoebiusColor('#1e90ff'),
+  secondaryColor: new MoebiusColor('#ff9900')
+});
+
+console.log(palette.colors.interpolate); // ['#1e90ff', '#9284fb', ...]
+```
+
+For palette types, options, color names and the full API, see the documentation at [möbius.dev](https://möbius.dev).
 
 ## Features
 
@@ -65,5 +87,3 @@ The sponsorship is an unique opportunity to alleviate more hours for me to maint
 [Support me on GitHub Sponsors](https://github.com/sponsors/phun-ky).
 
 ![logo](./docs/public/logo/logo-ring.png)
-
-p.s. **Ukraine is still under brutal Russian invasion. A lot of Ukrainian people are hurt, without shelter and need help**. You can help in various ways, for instance, directly helping refugees, spreading awareness, putting pressure on your local government or companies. You can also support Ukraine by donating e.g. to [Red Cross](https://www.icrc.org/en/donate/ukraine), [Ukraine humanitarian organisation](https://savelife.in.ua/en/donate-en/#donate-army-card-weekly) or [donate Ambulances for Ukraine](https://www.gofundme.com/f/help-to-save-the-lives-of-civilians-in-a-war-zone).

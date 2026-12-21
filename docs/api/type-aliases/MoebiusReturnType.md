@@ -4,7 +4,7 @@
 
 ```ts
 type MoebiusReturnType = Promise<{
-  MoebiusColor: (
+  MoebiusColor: new (
     color: MoebiusChromaColorInputType,
     name?: string
   ) => MoebiusColor;

@@ -22,9 +22,7 @@ Defined in: [classes/MoebiusPalettes.ts:34](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.accents;
-```
+`MoebiusPaletteInterface.accents`
 
 ---
 
@@ -38,9 +36,7 @@ Defined in: [classes/MoebiusPalettes.ts:33](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.all;
-```
+`MoebiusPaletteInterface.all`
 
 ---
 
@@ -54,9 +50,7 @@ Defined in: [classes/MoebiusPalettes.ts:24](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.baseColor;
-```
+`MoebiusPaletteInterface.baseColor`
 
 ---
 
@@ -70,9 +64,7 @@ Defined in: [classes/MoebiusPalettes.ts:26](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.colors;
-```
+`MoebiusPaletteInterface.colors`
 
 ---
 
@@ -86,9 +78,7 @@ Defined in: [classes/MoebiusPalettes.ts:28](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.defaultOptions;
-```
+`MoebiusPaletteInterface.defaultOptions`
 
 ---
 
@@ -102,9 +92,7 @@ Defined in: [classes/MoebiusPalettes.ts:32](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.options;
-```
+`MoebiusPaletteInterface.options`
 
 ---
 
@@ -118,9 +106,7 @@ Defined in: [classes/MoebiusPalettes.ts:25](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.secondaryColor;
-```
+`MoebiusPaletteInterface.secondaryColor`
 
 ---
 
@@ -134,9 +120,7 @@ Defined in: [classes/MoebiusPalettes.ts:27](https://github.com/phun-ky/moebius/b
 
 #### Implementation of
 
-```ts
-MoebiusPaletteInterface.themes;
-```
+`MoebiusPaletteInterface.themes`
 
 ## Methods
 
@@ -163,15 +147,9 @@ The base color for generating the analogous palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -212,15 +190,9 @@ The base color for generating the complement palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.<
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -271,15 +243,9 @@ The secondary color for the palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Palette options.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -346,15 +312,9 @@ The interval between harmonized colors (degrees).
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -397,15 +357,9 @@ The base color for generating the hexadic palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -552,7 +506,7 @@ The base color for the palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
 
@@ -605,15 +559,9 @@ The base color for generating the pentadic palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -654,15 +602,9 @@ The base color for generating the split palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -703,15 +645,9 @@ The base color for generating the tetradic palette.
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Options for generating the palette.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
@@ -752,15 +688,9 @@ The input color in various formats (HEX, RGB, HSL, etc.).
 ##### options?
 
 | [`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
+| [`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`> = `{}`
 
 Additional options for palette generation.
-
-[`MoebiusPaletteOptionsType`](../type-aliases/MoebiusPaletteOptionsType.md)
-
----
-
-[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type)<`string`, `unknown`>
 
 #### Returns
 
