@@ -18,13 +18,17 @@ describe('Moebius', () => {
     assert.equal(fetchSpy.mock.callCount(), 0);
   });
 
-  it('gives empty names and makes no request with colorNames: false', async (t) => {
+  it('gives empty names and makes no request without colorNames or with false', async (t) => {
     const fetchSpy = t.mock.method(globalThis, 'fetch');
     const warn = t.mock.method(console, 'warn', () => {});
-    const { MoebiusColor } = await Moebius({ colorNames: false });
 
-    assert.equal(new MoebiusColor('#ff9900').name, '');
-    assert.equal(new MoebiusColor('#ff9900').hex, '#ff9900');
+    for (const options of [undefined, {}, { colorNames: false as const }]) {
+      const { MoebiusColor } = await Moebius(options);
+
+      assert.equal(new MoebiusColor('#ff9900').name, '');
+      assert.equal(new MoebiusColor('#ff9900').hex, '#ff9900');
+    }
+
     assert.equal(fetchSpy.mock.callCount(), 0);
     assert.equal(warn.mock.callCount(), 0);
   });

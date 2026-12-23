@@ -48,5 +48,5 @@ const palette = new MoebiusPalettes({
 console.log(palette.colors.interpolate); // ['#1e90ff', '#9284fb', ...]
 ```
 
-Pass `colorNames` to choose where color names come from; see
-[Color names](../usage/#color-names).
+Colors get names only from a list you pass as `colorNames`; see
+[Color names](../usage/#color-names) for how to get one.

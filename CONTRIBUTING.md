@@ -143,7 +143,7 @@ Larger changes are best discussed in an issue first, so the work fits the [roadm
 
 #### Architecture
 
-- **`src/main.ts`** exports `Moebius()`: it loads color names (from the `colorNames` option, or the deprecated default URL) and returns the classes below, with color naming wired in.
+- **`src/main.ts`** exports `Moebius()`: it loads color names from the `colorNames` option, if given, and returns the classes below, with color naming wired in.
 - **`src/classes`** holds `MoebiusColor` (one color in every color space), `MoebiusPalettes` (every palette for a base color) and `MoebiusSVGHelper` (SVG pie charts of palettes), with the classes they use.
 - **`src/features`** has one module per palette type (analogous, complement, interpolate, luminance shift, and so on), and **`src/utils`** the color conversions, color names and SVG helpers.
 - **`rollup.config.js`** builds `dist/moebius.js`, an ES module that imports its runtime dependencies, `chroma-js` and `@phun-ky/typeof`. TypeScript writes the declarations to `dist/types`, and `scripts/fix-declaration-imports.mjs` makes their imports work in Node.

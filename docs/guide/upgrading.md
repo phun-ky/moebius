@@ -17,6 +17,35 @@ though 3.0 claimed to support those versions. `import` works as before.
 const { default: Moebius } = require('@phun-ky/moebius');
 ```
 
+### No default color names
+
+Without `colorNames`, `Moebius()` used to fetch about 32,000 names from a
+deprecated third-party service and log a warning. It no longer fetches
+anything: without `colorNames`, every color's `name` is `''`, the same as
+`colorNames: false`. If you use color names, fetch a list and pass it:
+
+```ts
+import Moebius from '@phun-ky/moebius';
+
+// 3.0: names came from https://color-names.herokuapp.com/v1/
+// const { MoebiusColor } = await Moebius();
+
+// 3.1: fetch a list and pass it
+const response = await fetch(
+  'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
+);
+
+if (!response.ok) throw new Error(`Color names: ${response.status}`);
+
+const { MoebiusColor } = await Moebius({ colorNames: await response.json() });
+
+console.log(new MoebiusColor('#ff9900').name);
+```
+
+Passing the URL as `colorNames`, serving your own copy, or installing
+`color-name-list` works too; see [Getting a list of color names](./usage/#getting-a-list-of-color-names).
+Without names, and with `colorNames: false`, nothing is requested.
+
 ### An exports map
 
 `package.json` now has an `exports` map. It exposes the package itself and
