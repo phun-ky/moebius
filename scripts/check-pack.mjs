@@ -209,6 +209,30 @@ try {
       problems.push('the installed tarball could not be imported or used');
     }
 
+    // CommonJS callers load it with require(esm), from Node.js 22.12
+    const required = `
+      const { default: Moebius } = require(${JSON.stringify(pkg.name)});
+      if (typeof Moebius !== 'function') throw new Error('no default export');
+      // The exports map serves package.json and closes off deep imports
+      require(${JSON.stringify(`${pkg.name}/package.json`)});
+      try {
+        require.resolve(${JSON.stringify(`${pkg.name}/${pkg.main}`)});
+        throw new Error('a deep import resolves past the exports map');
+      } catch (error) {
+        if (error.code !== 'ERR_PACKAGE_PATH_NOT_EXPORTED') throw error;
+      }
+      console.log('loaded with require(), and the exports map holds');
+    `;
+
+    try {
+      execFileSync('node', ['--input-type=commonjs', '-e', required], {
+        cwd: app,
+        stdio: 'inherit'
+      });
+    } catch {
+      problems.push('the installed tarball could not be loaded with require()');
+    }
+
     // Compile the documented usage against the published declarations, so
     // types that don't match the docs fail here
     writeFileSync(

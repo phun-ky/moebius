@@ -1,5 +1,4 @@
 import { isObjectPlain } from '@phun-ky/typeof';
-import chroma from 'chroma-js';
 
 import { MoebiusColor } from './classes/MoebiusColor';
 import { MoebiusPalettes } from './classes/MoebiusPalettes';
@@ -9,6 +8,7 @@ import {
   MoebiusOptionsType,
   MoebiusReturnType
 } from './types';
+import { toChroma } from './utils/check-input';
 import { createNameLookup, loadColorNames } from './utils/color-names';
 import { matchNearestColor } from './utils/nearest-color';
 
@@ -23,7 +23,7 @@ export type { MoebiusColor, MoebiusPalettes, MoebiusSVGHelper };
  * @function initializeColorNames
  * @param colorNames - See `MoebiusOptionsType.colorNames`.
  * @returns A function from a color to the nearest known color's name, or
- *   `''` when `colorNames` is `false`
+ *   `''` when `colorNames` is left out or `false`
  *
  * @example
  * ```ts
@@ -34,7 +34,7 @@ export type { MoebiusColor, MoebiusPalettes, MoebiusSVGHelper };
 const initializeColorNames = async (
   colorNames?: MoebiusOptionsType['colorNames']
 ): Promise<(color: string) => string> => {
-  if (colorNames === false) return () => '';
+  if (colorNames === undefined || colorNames === false) return () => '';
 
   return createNameLookup(matchNearestColor(await loadColorNames(colorNames)));
 };
@@ -49,8 +49,8 @@ const initializeColorNames = async (
  *
  * @function
  * @param {MoebiusOptionsType} [options] - Options; `colorNames` sets where
- *   color names come from. Without it, names are fetched from
- *   https://color-names.herokuapp.com/v1/, which is deprecated.
+ *   color names come from. Without it, no names are loaded and every
+ *   color's `name` is `''`.
  * @returns {Promise<MoebiusReturnType>} An object containing Moebius utility classes
  * @throws {TypeError} If `options` is not an object, or `colorNames` has an
  *   unsupported shape.
@@ -76,7 +76,7 @@ async function Moebius(options?: MoebiusOptionsType): MoebiusReturnType {
    */
   class MoebiusColorAbstract extends MoebiusColor {
     constructor(color: MoebiusChromaColorInputType) {
-      const hex = chroma(color).hex();
+      const hex = toChroma(color, 'MoebiusColor').hex();
 
       super(hex, colorNames(hex));
     }

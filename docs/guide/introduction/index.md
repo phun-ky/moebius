@@ -8,12 +8,12 @@ Check out the online generator version of **Möbius** at [https://moebius.wtf](h
 
 ### Prerequisites for package install
 
-- [Node.js](https://nodejs.org/) version 22.9.0 or higher
+- [Node.js](https://nodejs.org/) version 22.12.0 or higher
 - npm version 11.0.0 or higher
 
 ::: info
 
-**Möbius** is an ESM package
+**Möbius** is ES modules only. CommonJS code can load it with `require()` from Node.js 22.12.
 
 :::
 
@@ -48,5 +48,5 @@ const palette = new MoebiusPalettes({
 console.log(palette.colors.interpolate); // ['#1e90ff', '#9284fb', ...]
 ```
 
-Pass `colorNames` to choose where color names come from; see
-[Color names](../usage/#color-names).
+Colors get names only from a list you pass as `colorNames`; see
+[Color names](../usage/#color-names) for how to get one.

@@ -69,10 +69,8 @@ export type MoebiusColorNamesType =
  */
 export type MoebiusOptionsType = {
   /**
-   * Color names to match colors against, or `false` for no names: no list
-   * is loaded and every color's `name` is `''`. Without it, `Moebius()`
-   * fetches names from https://color-names.herokuapp.com/v1/, which is
-   * deprecated and will stop being the default in 3.0.
+   * Color names to match colors against. Left out or `false`, no list is
+   * loaded, no request is made and every color's `name` is `''`.
    */
   colorNames?: MoebiusColorNamesType | false;
 };
@@ -159,6 +157,11 @@ export type MoebiusPaletteOptionsType = {
   correctLightness?: boolean;
   noDuplicates?: boolean;
   colorScaleMode?: MoebiusInterpolationMode;
+  /**
+   * Never read: use `divergentColor`.
+   *
+   * @deprecated Use `divergentColor`. Removed in 4.0 at the earliest.
+   */
   divergingColor?: string;
   reverseDirection?: boolean;
   numberOfColors?: number;

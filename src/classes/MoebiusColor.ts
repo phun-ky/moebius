@@ -13,6 +13,7 @@ import {
   MoebiusXYZObjectType,
   MoebiusChromaColorInputType
 } from '../types';
+import { checkColorSpace } from '../utils/check-input';
 import * as CONVERTERS from '../utils/converters';
 
 /**
@@ -79,6 +80,8 @@ export class MoebiusColor implements MoebiusColorInterface {
   toObject(type?: 'rgb'): MoebiusRGBObjectType;
   toObject(type?: string): MoebiusRGBObjectType | MoebiusHSLObjectType;
   toObject(type?: string): MoebiusRGBObjectType | MoebiusHSLObjectType {
+    checkColorSpace('toObject()', type);
+
     return CONVERTERS.toObject(this.color, type);
   }
   /**
@@ -90,6 +93,8 @@ export class MoebiusColor implements MoebiusColorInterface {
   toFloat(type?: 'rgb'): MoebiusRGBObjectType;
   toFloat(type?: string): MoebiusRGBObjectType | MoebiusHSLObjectType;
   toFloat(type?: string): MoebiusRGBObjectType | MoebiusHSLObjectType {
+    checkColorSpace('toFloat()', type);
+
     return CONVERTERS.toFloat(this.color, type);
   }
 }

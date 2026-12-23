@@ -45,8 +45,9 @@ And then you can enjoy your palettes!
 
 ## Color names
 
-Every `MoebiusColor` gets the name of the nearest known color. Tell `Moebius()`
-where the names come from with `colorNames`:
+Every `MoebiusColor` gets the name of the nearest known color from a list you
+pass to `Moebius()` with `colorNames`. Without `colorNames`, no list is loaded,
+no request is made, and every color's `name` is `''`.
 
 ```ts
 import Moebius from '@phun-ky/moebius';
@@ -74,16 +75,40 @@ const { MoebiusColor } = await Moebius({ colorNames: '/colornames.json' });
 Invalid data throws a `TypeError`, and a URL that responds with an error status
 throws an `Error`.
 
-::: warning Deprecated default
+### Getting a list of color names
 
-Without `colorNames`, `Moebius()` fetches about 32,000 names (2.3 MB) from
-`https://color-names.herokuapp.com/v1/` on every call, and logs a warning once.
-That default is deprecated, and 3.1 will stop fetching by default. Pass
-`colorNames`, for example the
-[color-name-list](https://github.com/meodai/color-names) data converted to
-name and hex.
+Möbius ships no names. [color-name-list](https://github.com/meodai/color-names)
+(MIT) has about 32,000 names in the `[{ name, hex }]` shape `colorNames`
+takes, and a "best of" list of 5,000 (200 kB). Fetch a list and pass it
+to `Moebius()`:
 
-:::
+```ts
+import Moebius from '@phun-ky/moebius';
+
+const response = await fetch(
+  'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
+);
+
+if (!response.ok) throw new Error(`Color names: ${response.status}`);
+
+const colorNames: { name: string; hex: string }[] = await response.json();
+const { MoebiusColor } = await Moebius({ colorNames });
+
+console.log(new MoebiusColor('#ff9900').name);
+```
+
+Or pass the URL, and `Moebius()` fetches and checks the list itself:
+
+```ts
+const { MoebiusColor } = await Moebius({
+  colorNames:
+    'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
+});
+```
+
+To avoid a request at run time, copy the JSON file into your app and serve it,
+as with `'/colornames.json'` above, or install `color-name-list` from npm and
+pass its `colornames` export.
 
 ## Palettes
 

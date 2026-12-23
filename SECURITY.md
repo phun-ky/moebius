@@ -36,16 +36,16 @@ Report vulnerabilities privately, either with GitHub's [private vulnerability re
 
 What you can rely on:
 
-- **Network access only for color names.** The only network request moebius makes is the one that loads color names in `Moebius()`. Pass `colorNames` as a map or an array of names, or `false`, and nothing is requested. Pass a URL, and only that URL is requested.
+- **Network access only for color names.** The only network request moebius makes is the one that loads color names in `Moebius()`. Leave `colorNames` out, pass `false`, or pass a map or an array of names, and nothing is requested. Pass a URL, and only that URL is requested.
 - **Loaded names are checked.** A failed response throws an `Error` with the status, a response that isn't JSON throws a `TypeError`, names in an unsupported shape throw a `TypeError`, and an empty list throws a `RangeError`. Options that aren't an object throw a `TypeError`.
+- **Input is checked.** A value that isn't a color throws a `TypeError`, with the `chroma-js` error as its `cause`. `numberOfColors` must be an integer from 2 to 1000, so no palette can exhaust memory. An unknown `colorScaleMode`, a color space other than `'rgb'` or `'hsl'` for `toObject()` and `toFloat()`, and an SVG size that isn't a positive number throw a `RangeError`.
 - **No dynamic code and no storage.** No `eval`, `new Function` or loading of code, and nothing is written to globals, storage or the file system. `MoebiusSVGHelper` creates SVG elements with `document` only when you call it.
 - **Releases are traceable.** Every release is built and published from GitHub Actions, with signed provenance (see below).
 
 What you can't rely on:
 
-- **The default color names source.** Without `colorNames`, `Moebius()` fetches names from `https://color-names.herokuapp.com/v1/`, a third-party service that is deprecated, and logs a warning once. Pass your own names to avoid it; 3.1 stops using it ([#184](https://github.com/phun-ky/moebius/issues/184)).
 - **A timeout.** The color names request has no timeout, so `Moebius()` waits as long as the server does.
-- **Checked colors.** Colors are parsed by `chroma-js`: an invalid color string throws its `Error`, `null` and `undefined` throw a `TypeError` from inside the library, and numbers are accepted as colors (`42` is `#00002a`). Check colors that come from users before passing them in.
+- **Every color string being rejected.** Anything `chroma-js` reads is a color, including CSS names and numbers (`42` is `#00002a`). Check colors that come from users against your own rules before passing them in.
 - **Unpredictable randomness.** Random colors, shuffles and SVG element IDs use `Math.random`, which is not cryptographically secure. Don't use them for anything secret.
 
 ## Verifying Releases

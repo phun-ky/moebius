@@ -41,6 +41,17 @@ const palette = new MoebiusPalettes({
 console.log(palette.colors.interpolate); // ['#1e90ff', '#9284fb', ...]
 ```
 
+Colors get names only from a list you pass. Fetch one, for example the 5,000 best names from [color-name-list](https://github.com/meodai/color-names), and pass it as `colorNames`:
+
+```ts
+const response = await fetch(
+  'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
+);
+const { MoebiusColor } = await Moebius({ colorNames: await response.json() });
+
+console.log(new MoebiusColor('#ff9900').name);
+```
+
 For palette types, options, color names and the full API, see the documentation at [möbius.dev](https://möbius.dev).
 
 ## Features
@@ -56,7 +67,7 @@ For palette types, options, color names and the full API, see the documentation 
 
 ## Requirements
 
-Node.js 22.9.0 or newer when used in Node.js.
+Möbius is ES modules only. In Node.js it needs 22.12.0 or newer, where CommonJS code can also load it with `require()`.
 
 ## Documentation
 
