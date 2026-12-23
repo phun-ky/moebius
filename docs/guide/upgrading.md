@@ -17,6 +17,25 @@ though 3.0 claimed to support those versions. `import` works as before.
 const { default: Moebius } = require('@phun-ky/moebius');
 ```
 
+### An exports map
+
+`package.json` now has an `exports` map. It exposes the package itself and
+`@phun-ky/moebius/package.json`, nothing else, so deep imports into the
+package stop working:
+
+```js
+// 3.0
+import Moebius from '@phun-ky/moebius/dist/moebius.js';
+
+// 3.1
+import Moebius from '@phun-ky/moebius';
+```
+
+Every type is exported from the package itself, so import types from
+`@phun-ky/moebius` too, not from `dist/types`. An import map or a URL that
+points straight at a file, as in [the browser without a bundler](#in-the-browser-without-a-bundler),
+isn't affected.
+
 ## From 2.x to 3.0
 
 Möbius 3.0.0 was released on 23 December 2026. It has one breaking change:
