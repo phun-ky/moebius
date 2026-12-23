@@ -64,14 +64,13 @@
     "/dist/moebius.js",
     "/dist/moebius.js.map",
     "/dist/types",
-    "/dist/THIRD_PARTY_LICENSES.txt",
     "/CHANGELOG.md"
   ],
   "sideEffects": false,
   "scripts": {
     "banners": "node scripts/banners/render.mjs",
     "bestpractices:url": "node scripts/bestpractices-url.mjs",
-    "build": "npm run clean && npm run rollup && node scripts/fix-declaration-imports.mjs && node scripts/third-party-licenses.mjs",
+    "build": "npm run clean && npm run rollup && node scripts/fix-declaration-imports.mjs",
     "check:bestpractices": "node scripts/check-bestpractices.mjs",
     "check:pack": "node scripts/check-pack.mjs",
     "clean": "rm -rf dist dts",
@@ -103,16 +102,16 @@
       "path": "./node_modules/git-cz"
     }
   },
+  "dependencies": {
+    "@phun-ky/typeof": "^3.0.10",
+    "chroma-js": "^3.3.0"
+  },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@phun-ky/typeof": "^3.0.10",
     "@release-it/conventional-changelog": "^12.0.2",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^1.0.2",
     "@types/chroma-js": "^3.1.3",
     "@types/node": "^24.19.4",
-    "chroma-js": "^3.3.0",
     "cobertura": "^1.0.1",
     "eslint": "^10.0.0",
     "eslint-config-phun-ky": "^3.0.3",
