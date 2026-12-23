@@ -56,7 +56,7 @@ For palette types, options, color names and the full API, see the documentation 
 
 ## Requirements
 
-Node.js 22.9.0 or newer when used in Node.js.
+Möbius is ES modules only. In Node.js it needs 22.12.0 or newer, where CommonJS code can also load it with `require()`.
 
 ## Documentation
 

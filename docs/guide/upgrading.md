@@ -1,5 +1,22 @@
 # Upgrading
 
+## From 3.0 to 3.1
+
+3.1 brings the changes planned for 3.0 that missed the 3.0.0 release. Some of
+them can break code that worked with 3.0, so check each one below.
+
+### Node.js 22.12 or newer
+
+`engines.node` is now `>=22.12.0`. Möbius is ES modules only. CommonJS code
+loads it with `require()`, which works for ES modules from Node.js 22.12. On
+22.9 to 22.11, `require('@phun-ky/moebius')` threw `ERR_REQUIRE_ESM` even
+though 3.0 claimed to support those versions. `import` works as before.
+
+```js
+// CommonJS, Node.js 22.12 or newer
+const { default: Moebius } = require('@phun-ky/moebius');
+```
+
 ## From 2.x to 3.0
 
 Möbius 3.0.0 was released on 23 December 2026. It has one breaking change:
