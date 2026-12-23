@@ -13,6 +13,6 @@ type MoebiusReturnType = Promise<{
 }>;
 ```
 
-Defined in: [types/index.ts:83](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L83)
+Defined in: [types/index.ts:81](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L81)
 
 Describes a color with multiple representations and metadata.

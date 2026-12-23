@@ -2,7 +2,7 @@
 
 # Interface: MoebiusColor
 
-Defined in: [classes/MoebiusColor.ts:26](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L26)
+Defined in: [classes/MoebiusColor.ts:27](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L27)
 
 MoebiusColor class representing a color with various formats and conversions.
 
@@ -24,7 +24,7 @@ const mColor = new MoebiusColor('#ff9900');
 cmyk: MoebiusCMYKObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:40](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L40)
+Defined in: [classes/MoebiusColor.ts:41](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L41)
 
 #### Implementation of
 
@@ -38,7 +38,7 @@ Defined in: [classes/MoebiusColor.ts:40](https://github.com/phun-ky/moebius/blob
 color: MoebiusChromaColorInputType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:27](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L27)
+Defined in: [classes/MoebiusColor.ts:28](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L28)
 
 #### Implementation of
 
@@ -52,7 +52,7 @@ Defined in: [classes/MoebiusColor.ts:27](https://github.com/phun-ky/moebius/blob
 hex: `#${string}`;
 ```
 
-Defined in: [classes/MoebiusColor.ts:29](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L29)
+Defined in: [classes/MoebiusColor.ts:30](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L30)
 
 #### Implementation of
 
@@ -66,7 +66,7 @@ Defined in: [classes/MoebiusColor.ts:29](https://github.com/phun-ky/moebius/blob
 hsi: MoebiusHSIObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:38](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L38)
+Defined in: [classes/MoebiusColor.ts:39](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L39)
 
 #### Implementation of
 
@@ -80,7 +80,7 @@ Defined in: [classes/MoebiusColor.ts:38](https://github.com/phun-ky/moebius/blob
 hsl: MoebiusHSLObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:31](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L31)
+Defined in: [classes/MoebiusColor.ts:32](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L32)
 
 #### Implementation of
 
@@ -94,7 +94,7 @@ Defined in: [classes/MoebiusColor.ts:31](https://github.com/phun-ky/moebius/blob
 hslFloat: MoebiusHSLObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:42](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L42)
+Defined in: [classes/MoebiusColor.ts:43](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L43)
 
 #### Implementation of
 
@@ -108,7 +108,7 @@ Defined in: [classes/MoebiusColor.ts:42](https://github.com/phun-ky/moebius/blob
 hsv: MoebiusHSVObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:33](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L33)
+Defined in: [classes/MoebiusColor.ts:34](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L34)
 
 #### Implementation of
 
@@ -122,7 +122,7 @@ Defined in: [classes/MoebiusColor.ts:33](https://github.com/phun-ky/moebius/blob
 hwb: MoebiusHWBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:32](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L32)
+Defined in: [classes/MoebiusColor.ts:33](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L33)
 
 #### Implementation of
 
@@ -136,7 +136,7 @@ Defined in: [classes/MoebiusColor.ts:32](https://github.com/phun-ky/moebius/blob
 lab: MoebiusLABObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:34](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L34)
+Defined in: [classes/MoebiusColor.ts:35](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L35)
 
 #### Implementation of
 
@@ -150,7 +150,7 @@ Defined in: [classes/MoebiusColor.ts:34](https://github.com/phun-ky/moebius/blob
 lch: MoebiusLCHObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:36](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L36)
+Defined in: [classes/MoebiusColor.ts:37](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L37)
 
 #### Implementation of
 
@@ -164,7 +164,7 @@ Defined in: [classes/MoebiusColor.ts:36](https://github.com/phun-ky/moebius/blob
 name: string;
 ```
 
-Defined in: [classes/MoebiusColor.ts:28](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L28)
+Defined in: [classes/MoebiusColor.ts:29](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L29)
 
 #### Implementation of
 
@@ -178,7 +178,7 @@ Defined in: [classes/MoebiusColor.ts:28](https://github.com/phun-ky/moebius/blob
 oklab: MoebiusLABObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:39](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L39)
+Defined in: [classes/MoebiusColor.ts:40](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L40)
 
 #### Implementation of
 
@@ -192,7 +192,7 @@ Defined in: [classes/MoebiusColor.ts:39](https://github.com/phun-ky/moebius/blob
 oklch: MoebiusLCHObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:37](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L37)
+Defined in: [classes/MoebiusColor.ts:38](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L38)
 
 #### Implementation of
 
@@ -206,7 +206,7 @@ Defined in: [classes/MoebiusColor.ts:37](https://github.com/phun-ky/moebius/blob
 rgb: `rgb(${number}, ${number}, ${number})`;
 ```
 
-Defined in: [classes/MoebiusColor.ts:30](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L30)
+Defined in: [classes/MoebiusColor.ts:31](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L31)
 
 #### Implementation of
 
@@ -220,7 +220,7 @@ Defined in: [classes/MoebiusColor.ts:30](https://github.com/phun-ky/moebius/blob
 rgbFloat: MoebiusRGBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:41](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L41)
+Defined in: [classes/MoebiusColor.ts:42](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L42)
 
 #### Implementation of
 
@@ -234,7 +234,7 @@ Defined in: [classes/MoebiusColor.ts:41](https://github.com/phun-ky/moebius/blob
 xyz: MoebiusXYZObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:35](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L35)
+Defined in: [classes/MoebiusColor.ts:36](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L36)
 
 #### Implementation of
 
@@ -250,7 +250,7 @@ Defined in: [classes/MoebiusColor.ts:35](https://github.com/phun-ky/moebius/blob
 toFloat(type: "hsl"): MoebiusHSLObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:89](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L89)
+Defined in: [classes/MoebiusColor.ts:92](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L92)
 
 Converts the color to a floating-point representation in the specified color space.
 
@@ -274,7 +274,7 @@ The floating-point representation of the color in the specified color space.
 toFloat(type?: "rgb"): MoebiusRGBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:90](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L90)
+Defined in: [classes/MoebiusColor.ts:93](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L93)
 
 Converts the color to a floating-point representation in the specified color space.
 
@@ -300,7 +300,7 @@ toFloat(type?: string):
   | MoebiusRGBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:91](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L91)
+Defined in: [classes/MoebiusColor.ts:94](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L94)
 
 Converts the color to a floating-point representation in the specified color space.
 
@@ -329,7 +329,7 @@ The floating-point representation of the color in the specified color space.
 toObject(type: "hsl"): MoebiusHSLObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:78](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L78)
+Defined in: [classes/MoebiusColor.ts:79](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L79)
 
 Converts the color to an object in the specified color space.
 
@@ -353,7 +353,7 @@ The color object in the specified color space.
 toObject(type?: "rgb"): MoebiusRGBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:79](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L79)
+Defined in: [classes/MoebiusColor.ts:80](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L80)
 
 Converts the color to an object in the specified color space.
 
@@ -379,7 +379,7 @@ toObject(type?: string):
   | MoebiusRGBObjectType;
 ```
 
-Defined in: [classes/MoebiusColor.ts:80](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L80)
+Defined in: [classes/MoebiusColor.ts:81](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusColor.ts#L81)
 
 Converts the color to an object in the specified color space.
 

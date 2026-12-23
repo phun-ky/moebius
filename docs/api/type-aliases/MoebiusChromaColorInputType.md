@@ -11,6 +11,6 @@ type MoebiusChromaColorInputType =
   | string;
 ```
 
-Defined in: [types/index.ts:280](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L280)
+Defined in: [types/index.ts:283](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L283)
 
 Input types accepted by Chroma or Moebius logic.

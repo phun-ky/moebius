@@ -6,4 +6,4 @@
 type MoebiusPaletteKey = (typeof paletteKeys)[number];
 ```
 
-Defined in: [types/index.ts:318](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L318)
+Defined in: [types/index.ts:321](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L321)

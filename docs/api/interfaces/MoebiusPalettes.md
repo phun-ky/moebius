@@ -2,7 +2,7 @@
 
 # Interface: MoebiusPalettes
 
-Defined in: [classes/MoebiusPalettes.ts:23](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L23)
+Defined in: [classes/MoebiusPalettes.ts:24](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L24)
 
 MoebiusPalettes class representing a set of color palettes and their variations.
 
@@ -18,7 +18,7 @@ MoebiusPalettes class representing a set of color palettes and their variations.
 accents: MoebiusPaletteAccentColorsInterface;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:34](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L34)
+Defined in: [classes/MoebiusPalettes.ts:35](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L35)
 
 #### Implementation of
 
@@ -32,7 +32,7 @@ Defined in: [classes/MoebiusPalettes.ts:34](https://github.com/phun-ky/moebius/b
 all: `#${string}`[] = [];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:33](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L33)
+Defined in: [classes/MoebiusPalettes.ts:34](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L34)
 
 #### Implementation of
 
@@ -46,7 +46,7 @@ Defined in: [classes/MoebiusPalettes.ts:33](https://github.com/phun-ky/moebius/b
 baseColor: MoebiusColorInterface;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:24](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L24)
+Defined in: [classes/MoebiusPalettes.ts:25](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L25)
 
 #### Implementation of
 
@@ -60,7 +60,7 @@ Defined in: [classes/MoebiusPalettes.ts:24](https://github.com/phun-ky/moebius/b
 colors: MoebiusPaletteColorsInterface;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:26](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L26)
+Defined in: [classes/MoebiusPalettes.ts:27](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L27)
 
 #### Implementation of
 
@@ -74,7 +74,7 @@ Defined in: [classes/MoebiusPalettes.ts:26](https://github.com/phun-ky/moebius/b
 defaultOptions: MoebiusPaletteDefaultOptionsType;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:28](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L28)
+Defined in: [classes/MoebiusPalettes.ts:29](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L29)
 
 #### Implementation of
 
@@ -88,7 +88,7 @@ Defined in: [classes/MoebiusPalettes.ts:28](https://github.com/phun-ky/moebius/b
 options: MoebiusPaletteOptionsType;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:32](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L32)
+Defined in: [classes/MoebiusPalettes.ts:33](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L33)
 
 #### Implementation of
 
@@ -102,7 +102,7 @@ Defined in: [classes/MoebiusPalettes.ts:32](https://github.com/phun-ky/moebius/b
 secondaryColor: MoebiusColorInterface;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:25](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L25)
+Defined in: [classes/MoebiusPalettes.ts:26](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L26)
 
 #### Implementation of
 
@@ -116,7 +116,7 @@ Defined in: [classes/MoebiusPalettes.ts:25](https://github.com/phun-ky/moebius/b
 themes: MoebiusThemeColorsInterface;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:27](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L27)
+Defined in: [classes/MoebiusPalettes.ts:28](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L28)
 
 #### Implementation of
 
@@ -132,7 +132,7 @@ analogous(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:286](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L286)
+Defined in: [classes/MoebiusPalettes.ts:288](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L288)
 
 Generate an analogous color palette based on the input color.
 
@@ -175,7 +175,7 @@ complement(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:102](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L102)
+Defined in: [classes/MoebiusPalettes.ts:104](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L104)
 
 Generate a complement color palette based on the input color.
 
@@ -222,7 +222,7 @@ darkMode(
 ): Record<string, MoebiusColorValueHexType[]>;
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:129](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L129)
+Defined in: [classes/MoebiusPalettes.ts:131](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L131)
 
 Generates a dark mode color palette based on the provided base and secondary colors.
 
@@ -279,7 +279,7 @@ harmonize(
 ): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:405](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L405)
+Defined in: [classes/MoebiusPalettes.ts:413](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L413)
 
 Generate a harmonized color palette based on the input color.
 
@@ -342,7 +342,7 @@ hexadic(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:260](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L260)
+Defined in: [classes/MoebiusPalettes.ts:262](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L262)
 
 Generate a hexadic color palette based on the input color.
 
@@ -387,7 +387,7 @@ interpolate(
 ): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:315](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L315)
+Defined in: [classes/MoebiusPalettes.ts:317](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L317)
 
 Interpolate between two colors and generate a color palette.
 
@@ -440,7 +440,7 @@ luminanceShift(
 ): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:346](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L346)
+Defined in: [classes/MoebiusPalettes.ts:351](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L351)
 
 Generate a luminance shift palette based on an array of colors, with optional diverging colors.
 
@@ -491,7 +491,7 @@ monochromatic(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:379](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L379)
+Defined in: [classes/MoebiusPalettes.ts:387](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L387)
 
 Generates a monochromatic color palette based on the given color.
 
@@ -544,7 +544,7 @@ pentadic(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:234](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L234)
+Defined in: [classes/MoebiusPalettes.ts:236](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L236)
 
 Generate a pentadic color palette based on the input color.
 
@@ -587,7 +587,7 @@ split(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:156](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L156)
+Defined in: [classes/MoebiusPalettes.ts:158](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L158)
 
 Generate a split color palette based on the input color.
 
@@ -630,7 +630,7 @@ tetradic(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:208](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L208)
+Defined in: [classes/MoebiusPalettes.ts:210](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L210)
 
 Generate a tetradic color palette based on the input color.
 
@@ -673,7 +673,7 @@ triadic(color: `#${string}`, options?:
   | Record<string, unknown>): `#${string}`[];
 ```
 
-Defined in: [classes/MoebiusPalettes.ts:182](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L182)
+Defined in: [classes/MoebiusPalettes.ts:184](https://github.com/phun-ky/moebius/blob/main/src/classes/MoebiusPalettes.ts#L184)
 
 Generates a triadic color palette based on the input color.
 

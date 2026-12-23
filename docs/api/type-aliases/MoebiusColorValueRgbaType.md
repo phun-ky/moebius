@@ -7,6 +7,6 @@ type MoebiusColorValueRgbaType =
   `rgb(${number}, ${number}, ${number}, ${number})`;
 ```
 
-Defined in: [types/index.ts:206](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L206)
+Defined in: [types/index.ts:209](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L209)
 
 RGBA color value string, e.g., 'rgb(255, 0, 0, 0.75)'.

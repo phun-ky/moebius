@@ -18,7 +18,7 @@ type MouseEventType<T> = MouseEvent & {
 };
 ```
 
-Defined in: [types/index.ts:291](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L291)
+Defined in: [types/index.ts:294](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L294)
 
 Represents the mouse event object for an element.
 

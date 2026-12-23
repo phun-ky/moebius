@@ -17,4 +17,4 @@ const paletteKeys: readonly [
 ];
 ```
 
-Defined in: [types/index.ts:305](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L305)
+Defined in: [types/index.ts:308](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L308)

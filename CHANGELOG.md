@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.1.0](https://github.com/phun-ky/moebius/compare/3.0.0...3.1.0) (2026-12-23)
+
+### Documentation
+
+* ✏️ add the 3.0 release banners ([9991b36](https://github.com/phun-ky/moebius/commit/9991b363215d188be918a5da93e45d129e7cfdf3)), closes [#217](https://github.com/phun-ky/moebius/issues/217)
+* ✏️ add the 3.0 upgrading guide and support policy ([7a8e020](https://github.com/phun-ky/moebius/commit/7a8e0202c26a163fe04d0c846fa09118cbc554be)), references [#216](https://github.com/phun-ky/moebius/issues/216)
+
+### Feature
+
+* 🎸 add an exports map ([c48dee9](https://github.com/phun-ky/moebius/commit/c48dee9551c583c499d66e82615989cbeebea6c8)), references [#183](https://github.com/phun-ky/moebius/issues/183)
+* 🎸 check input at the API boundary ([2f6f63d](https://github.com/phun-ky/moebius/commit/2f6f63d95b3731bc5f60261a22e10e64e9cdfb2b)), references [#215](https://github.com/phun-ky/moebius/issues/215)
+* 🎸 require Node.js 22.12 for require() of the ES module ([89b720b](https://github.com/phun-ky/moebius/commit/89b720b4994b378cf86ede6777b8b4dbddd7ed7f)), references [#209](https://github.com/phun-ky/moebius/issues/209)
+* 🎸 stop fetching color names by default ([e9dca0d](https://github.com/phun-ky/moebius/commit/e9dca0dbf8dece110775b37b7c309afbeabc43d2)), references [#184](https://github.com/phun-ky/moebius/issues/184)
+
 ## [3.0.0](https://github.com/phun-ky/moebius/compare/2.3.1...3.0.0) (2026-12-23)
 
 ### ⚠ BREAKING CHANGES

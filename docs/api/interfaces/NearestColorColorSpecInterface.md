@@ -2,7 +2,7 @@
 
 # Interface: NearestColorColorSpecInterface
 
-Defined in: [types/index.ts:262](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L262)
+Defined in: [types/index.ts:265](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L265)
 
 A named color + metadata for nearest-color matching source.
 
@@ -14,7 +14,7 @@ A named color + metadata for nearest-color matching source.
 name: string;
 ```
 
-Defined in: [types/index.ts:263](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L263)
+Defined in: [types/index.ts:266](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L266)
 
 ---
 
@@ -24,7 +24,7 @@ Defined in: [types/index.ts:263](https://github.com/phun-ky/moebius/blob/main/sr
 rgb: MoebiusRGBObjectType;
 ```
 
-Defined in: [types/index.ts:265](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L265)
+Defined in: [types/index.ts:268](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L268)
 
 ---
 
@@ -34,4 +34,4 @@ Defined in: [types/index.ts:265](https://github.com/phun-ky/moebius/blob/main/sr
 source: string;
 ```
 
-Defined in: [types/index.ts:264](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L264)
+Defined in: [types/index.ts:267](https://github.com/phun-ky/moebius/blob/main/src/types/index.ts#L267)

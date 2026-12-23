@@ -25,8 +25,8 @@ This includes:
 [`MoebiusOptionsType`](../type-aliases/MoebiusOptionsType.md)
 
 Options; `colorNames` sets where
-color names come from. Without it, names are fetched from
-https://color-names.herokuapp.com/v1/, which is deprecated.
+color names come from. Without it, no names are loaded and every
+color's `name` is `''`.
 
 ## Returns
 
