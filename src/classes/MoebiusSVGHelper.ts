@@ -26,6 +26,18 @@ export class MoebiusSVGHelper {
     colors: MoebiusColorValueHexType[][],
     size: number = 256
   ): DocumentFragment {
+    if (!Array.isArray(colors)) {
+      throw new TypeError(
+        'getColorPiePaths: colors must be an array of color arrays'
+      );
+    }
+
+    if (typeof size !== 'number' || !Number.isFinite(size) || size <= 0) {
+      throw new RangeError(
+        `getColorPiePaths: size must be a positive number, got ${String(size)}`
+      );
+    }
+
     const df = document.createDocumentFragment();
     const defsElement = document.createElementNS(this.xlmns, 'defs');
     const maskElement = document.createElementNS(this.xlmns, 'mask');

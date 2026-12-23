@@ -46,6 +46,42 @@ Passing the URL as `colorNames`, serving your own copy, or installing
 `color-name-list` works too; see [Getting a list of color names](./usage/#getting-a-list-of-color-names).
 Without names, and with `colorNames: false`, nothing is requested.
 
+### Input checks
+
+Invalid input used to fail deep inside `chroma-js` with messages such as
+`Cannot read properties of undefined (reading 'hex')`, or never fail at all.
+Möbius now checks it where you pass it in, and throws a `TypeError` or
+`RangeError` that names the option:
+
+| Input                                                                               | 3.0                                             | 3.1                                                |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------------- |
+| `numberOfColors` of `Infinity`                                                      | Runs until out of memory                        | `RangeError`                                       |
+| `numberOfColors` of `0`, `1`, `-5`, `NaN`, `2.5` or over 1000                       | `TypeError`, `RangeError`, or rounds `2.5` to 3 | `RangeError`: an integer from 2 to 1000            |
+| `numberOfColors` of `'8'`                                                           | 8 colors                                        | `TypeError`                                        |
+| `colorScaleMode` that isn't a mode                                                  | `Error` from `chroma-js`                        | `RangeError`                                       |
+| `divergentColor`, or a `MoebiusColor`, that isn't a color                           | `Error` or `TypeError` from `chroma-js`         | `TypeError`, with the `chroma-js` error as `cause` |
+| `new MoebiusPalettes()` without `baseColor` and `secondaryColor` as `MoebiusColor`s | `TypeError` from inside                         | `TypeError` naming the option                      |
+| `toObject()` or `toFloat()` with a type other than `'rgb'` or `'hsl'`               | Returned RGB                                    | `RangeError`                                       |
+| `getColorPiePaths()` with a size that isn't a positive number                       | Invalid SVG                                     | `RangeError`                                       |
+
+Both are `Error`s, so code that catches errors keeps working. Code that relied
+on rounding, on numeric strings, or on `toObject('lab')` returning RGB needs a
+change:
+
+```ts
+const palettes = new MoebiusPalettes({
+  baseColor: new MoebiusColor('#1e90ff'),
+  secondaryColor: new MoebiusColor('#ff9900'),
+  // 3.0 rounded 7.5 to 8 and read '8' as 8; 3.1 wants an integer
+  numberOfColors: 8
+});
+
+console.log(palettes.colors.interpolate.length); // 8
+```
+
+The `divergingColor` option was never read. It is deprecated in favour of
+`divergentColor` and will be removed in 4.0.
+
 ### An exports map
 
 `package.json` now has an `exports` map. It exposes the package itself and

@@ -11,6 +11,7 @@ import {
   MoebiusChromaColorInputType,
   MoebiusThemeColorsInterface
 } from '../types';
+import { checkPaletteOptions, checkPalettesInput } from '../utils/check-input';
 
 import { MoebiusAccentColors } from './MoebiusAccentColors';
 import { MoebiusPaletteColors } from './MoebiusPaletteColors';
@@ -38,7 +39,8 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
    * @param {MoebiusPaletteOptionsType} options - Options for configuring the palettes.
    */
   constructor(options: MoebiusPaletteOptionsType) {
-    this.options = { ...this.defaultOptions, ...options };
+    checkPalettesInput(options);
+    this.options = checkPaletteOptions({ ...this.defaultOptions, ...options });
     this.baseColor = this.options.baseColor;
     this.secondaryColor = this.options.secondaryColor;
     this.themes = new MoebiusThemeColors({
@@ -103,7 +105,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.complement(color, currentOptions);
   }
@@ -131,7 +133,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     secondaryColor: MoebiusChromaColorInputType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): Record<string, MoebiusColorValueHexType[]> {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.darkMode(baseColor, secondaryColor, currentOptions);
   }
@@ -157,7 +159,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.split(color, currentOptions);
   }
@@ -183,7 +185,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.triadic(color, currentOptions);
   }
@@ -209,7 +211,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.tetradic(color, currentOptions);
   }
@@ -235,7 +237,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.pentadic(color, currentOptions);
   }
@@ -261,7 +263,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.hexadic(color, currentOptions);
   }
@@ -287,7 +289,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.analogous(color, currentOptions);
   }
@@ -317,7 +319,10 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     secondaryColor: MoebiusColorValueHexType,
     options?: MoebiusPaletteOptionsType
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...(options || {}) };
+    const currentOptions = checkPaletteOptions({
+      ...this.options,
+      ...(options || {})
+    });
 
     return FEATURES.interpolate(primaryColor, secondaryColor, currentOptions);
   }
@@ -349,7 +354,10 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
 
     options?: MoebiusPaletteOptionsType
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...(options || {}) };
+    const currentOptions = checkPaletteOptions({
+      ...this.options,
+      ...(options || {})
+    });
 
     return FEATURES.luminanceShift(colors, divergingColors, currentOptions);
   }
@@ -380,7 +388,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     color: MoebiusColorValueHexType,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.monochromatic(color, currentOptions);
   }
@@ -409,7 +417,7 @@ export class MoebiusPalettes implements MoebiusPaletteInterface {
     interval: number,
     options: Record<string, unknown> | MoebiusPaletteOptionsType = {}
   ): MoebiusColorValueHexType[] {
-    const currentOptions = { ...this.options, ...options };
+    const currentOptions = checkPaletteOptions({ ...this.options, ...options });
 
     return FEATURES.harmonize(color, start, end, interval, currentOptions);
   }

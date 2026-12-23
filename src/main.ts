@@ -1,5 +1,4 @@
 import { isObjectPlain } from '@phun-ky/typeof';
-import chroma from 'chroma-js';
 
 import { MoebiusColor } from './classes/MoebiusColor';
 import { MoebiusPalettes } from './classes/MoebiusPalettes';
@@ -9,6 +8,7 @@ import {
   MoebiusOptionsType,
   MoebiusReturnType
 } from './types';
+import { toChroma } from './utils/check-input';
 import { createNameLookup, loadColorNames } from './utils/color-names';
 import { matchNearestColor } from './utils/nearest-color';
 
@@ -76,7 +76,7 @@ async function Moebius(options?: MoebiusOptionsType): MoebiusReturnType {
    */
   class MoebiusColorAbstract extends MoebiusColor {
     constructor(color: MoebiusChromaColorInputType) {
-      const hex = chroma(color).hex();
+      const hex = toChroma(color, 'MoebiusColor').hex();
 
       super(hex, colorNames(hex));
     }

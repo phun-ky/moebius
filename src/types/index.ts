@@ -157,6 +157,11 @@ export type MoebiusPaletteOptionsType = {
   correctLightness?: boolean;
   noDuplicates?: boolean;
   colorScaleMode?: MoebiusInterpolationMode;
+  /**
+   * Never read: use `divergentColor`.
+   *
+   * @deprecated Use `divergentColor`. Removed in 4.0 at the earliest.
+   */
   divergingColor?: string;
   reverseDirection?: boolean;
   numberOfColors?: number;
