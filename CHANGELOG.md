@@ -1,5 +1,33 @@
 # Changelog
 
+## [3.0.0](https://github.com/phun-ky/moebius/compare/2.3.1...3.0.0) (2026-12-23)
+
+### ⚠ BREAKING CHANGES
+
+* chroma-js and @phun-ky/typeof are installed as
+  dependencies and imported by dist/moebius.js. With a bundler, nothing
+  changes. Without one, load moebius through an import map or a CDN that
+  resolves bare imports (such as esm.sh or jsDelivr's +esm).
+  dist/THIRD_PARTY_LICENSES.txt is no longer published.
+
+### Tasks
+
+* 🤖 bump eslint-config-phun-ky from 2.0.10 to 3.0.0 ([8553913](https://github.com/phun-ky/moebius/commit/8553913a0ee6086cc4b008c87f7c932b004af35f))
+* 🤖 bump the minor-and-patch group across 1 directory with 7 updates ([b0c3578](https://github.com/phun-ky/moebius/commit/b0c3578340989a0b342fa03770a24b1bcb6971b6))
+* 🤖 eslint-config-phun-ky 3.0.3 ([a0281e1](https://github.com/phun-ky/moebius/commit/a0281e1d97b68dd878f0a7215b560c69798185ee))
+
+### Documentation
+
+* ✏️ describe the declared runtime dependencies ([b3ab174](https://github.com/phun-ky/moebius/commit/b3ab174772c182342404e295cc2dad1dcd85b592)), references [#204](https://github.com/phun-ky/moebius/issues/204)
+
+### Feature
+
+* 🎸 install chroma-js and @phun-ky/typeof instead of bundling them ([c641fa8](https://github.com/phun-ky/moebius/commit/c641fa837baadaff07f0baa69469ffaf9c82d7fe)), references [#204](https://github.com/phun-ky/moebius/issues/204)
+
+### Refactoring
+
+* 💡 match color names with moebius's own nearest color code ([92acc60](https://github.com/phun-ky/moebius/commit/92acc60f20c4ca3c5e2c170c907a3303ea422983)), references [#204](https://github.com/phun-ky/moebius/issues/204)
+
 ## [2.3.1](https://github.com/phun-ky/moebius/compare/2.3.0...2.3.1) (2026-12-01)
 
 ### Tasks
