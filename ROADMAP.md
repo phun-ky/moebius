@@ -4,21 +4,24 @@ What moebius intends to do, and not do, from October 2026 to October 2027. It's 
 
 ## Planned
 
-### Keeping 2.x stable
+### Keeping 3.x stable
 
-- **No breaking changes in 2.x.** The current major is supported as a whole and the previous one gets high and critical security fixes for 6 months; see the [security policy](SECURITY.md#supported-versions).
+- **No breaking changes in 3.x after 3.1.** The current major is supported as a whole and the previous one gets high and critical security fixes for 6 months; see the [security policy](SECURITY.md#supported-versions).
 - **Deprecations before removals:** a deprecated API keeps working through one full major.
 
-### 3.0
-
-The breaking changes are collected in the [3.0 milestone](https://github.com/phun-ky/moebius/milestone/7):
+### 3.0, released on 23 December 2026
 
 - **Runtime libraries as dependencies:** `chroma-js` and `@phun-ky/typeof` installed from npm instead of bundled into `dist`, so `npm audit` and Dependabot see them, and `nearest-color` replaced by moebius's own code ([#204](https://github.com/phun-ky/moebius/issues/204)).
+- **Release notes and an [upgrading guide](https://möbius.dev/guide/upgrading)** ([#216](https://github.com/phun-ky/moebius/issues/216)).
+
+### 3.1
+
+The changes planned for 3.0 that missed the 3.0.0 release, collected in the [3.1 milestone](https://github.com/phun-ky/moebius/milestone/11). The upgrading guide covers each one:
+
 - **No default color names service:** `Moebius()` stops fetching names from a deprecated third-party URL ([#184](https://github.com/phun-ky/moebius/issues/184)).
 - **An `exports` map** ([#183](https://github.com/phun-ky/moebius/issues/183)).
 - **Node.js 22.12 or later**, where `require()` of an ES module works ([#209](https://github.com/phun-ky/moebius/issues/209)).
 - **An API review:** consistent input checks and errors ([#215](https://github.com/phun-ky/moebius/issues/215)).
-- **Release notes and an upgrading guide** with before and after code for every breaking change ([#216](https://github.com/phun-ky/moebius/issues/216)).
 
 ### Project health
 
