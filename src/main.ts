@@ -23,7 +23,7 @@ export type { MoebiusColor, MoebiusPalettes, MoebiusSVGHelper };
  * @function initializeColorNames
  * @param colorNames - See `MoebiusOptionsType.colorNames`.
  * @returns A function from a color to the nearest known color's name, or
- *   `''` when `colorNames` is `false`
+ *   `''` when `colorNames` is left out or `false`
  *
  * @example
  * ```ts
@@ -34,7 +34,7 @@ export type { MoebiusColor, MoebiusPalettes, MoebiusSVGHelper };
 const initializeColorNames = async (
   colorNames?: MoebiusOptionsType['colorNames']
 ): Promise<(color: string) => string> => {
-  if (colorNames === false) return () => '';
+  if (colorNames === undefined || colorNames === false) return () => '';
 
   return createNameLookup(matchNearestColor(await loadColorNames(colorNames)));
 };
@@ -49,8 +49,8 @@ const initializeColorNames = async (
  *
  * @function
  * @param {MoebiusOptionsType} [options] - Options; `colorNames` sets where
- *   color names come from. Without it, names are fetched from
- *   https://color-names.herokuapp.com/v1/, which is deprecated.
+ *   color names come from. Without it, no names are loaded and every
+ *   color's `name` is `''`.
  * @returns {Promise<MoebiusReturnType>} An object containing Moebius utility classes
  * @throws {TypeError} If `options` is not an object, or `colorNames` has an
  *   unsupported shape.

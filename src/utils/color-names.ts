@@ -3,17 +3,7 @@ import chroma from 'chroma-js';
 
 import { MoebiusColorNamesType } from '../types';
 
-/**
- * Where `Moebius()` fetches color names from when none are passed.
- *
- * @deprecated Pass `colorNames` to `Moebius()`; 3.0 stops fetching by default.
- */
-export const DEFAULT_COLOR_NAMES_URL = 'https://color-names.herokuapp.com/v1/';
-
 const HEX_COLOR = /^#?(?:[0-9a-f]{3}|[0-9a-f]{6})$/i;
-
-let hasWarnedAboutDefault = false;
-
 /**
  * Normalize a hex color to `#rrggbb` or `#rgb`, lowercased.
  *
@@ -117,28 +107,14 @@ const fetchColorNames = async (
  * Load color names for `Moebius()`.
  *
  * @param colorNames - A map, an array or a URL; see `MoebiusColorNamesType`.
- *   Without it, names are fetched from the deprecated default URL and a
- *   warning is logged once.
  * @returns A map of name to hex.
  * @throws {TypeError} If `colorNames` or the data it points to has an
  *   unsupported shape.
  * @throws {Error} If a URL responds with an error status.
  */
 export const loadColorNames = async (
-  colorNames?: MoebiusColorNamesType
+  colorNames: MoebiusColorNamesType
 ): Promise<Record<string, string>> => {
-  if (colorNames === undefined) {
-    if (!hasWarnedAboutDefault) {
-      hasWarnedAboutDefault = true;
-      // eslint-disable-next-line no-console -- deprecation notice for consumers
-      console.warn(
-        `@phun-ky/moebius: fetching color names from ${DEFAULT_COLOR_NAMES_URL} is deprecated and stops being the default in 3.0. Pass colorNames to Moebius().`
-      );
-    }
-
-    return fetchColorNames(DEFAULT_COLOR_NAMES_URL);
-  }
-
   if (isString(colorNames) || colorNames instanceof URL) {
     return fetchColorNames(colorNames);
   }
