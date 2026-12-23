@@ -164,6 +164,10 @@ export default defineConfig({
           link: '/guide/usage/'
         },
         {
+          text: 'Upgrading',
+          link: '/guide/upgrading'
+        },
+        {
           text: 'Development',
           link: '/guide/development'
         }

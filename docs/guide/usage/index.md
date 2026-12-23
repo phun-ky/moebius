@@ -78,7 +78,7 @@ throws an `Error`.
 
 Without `colorNames`, `Moebius()` fetches about 32,000 names (2.3 MB) from
 `https://color-names.herokuapp.com/v1/` on every call, and logs a warning once.
-That default is deprecated, and 3.0 will stop fetching by default. Pass
+That default is deprecated, and 3.1 will stop fetching by default. Pass
 `colorNames`, for example the
 [color-name-list](https://github.com/meodai/color-names) data converted to
 name and hex.
