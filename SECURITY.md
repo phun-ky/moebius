@@ -6,13 +6,14 @@
 
 Support follows the major version:
 
-| Release                  | Supported |
-| ------------------------ | --------- |
-| `2.x`, the current major | ✅        |
-| `1.x`                    | ❌        |
+| Release                  | Supported                                        |
+| ------------------------ | ------------------------------------------------ |
+| `3.x`, the current major | ✅                                               |
+| `2.x`                    | High and critical fixes only, until 23 June 2027 |
+| `1.x`                    | ❌                                               |
 
-- **The current major is supported as a whole.** Fixes are released as a new patch or minor of it, and upgrading within a major never breaks your code.
-- **The previous major gets fixes for high and critical vulnerabilities for 6 months** after the next major is released, as a patch on its latest release. For `1.x`, that period ended in November 2025 (2.0.0 was released on 5 May 2025).
+- **The current major is supported as a whole.** Fixes are released as a new patch or minor of it, and upgrading within a major never breaks your code. One exception: 3.1 brings changes planned for 3.0 that missed the 3.0.0 release ([#183](https://github.com/phun-ky/moebius/issues/183), [#184](https://github.com/phun-ky/moebius/issues/184), [#209](https://github.com/phun-ky/moebius/issues/209)), described in the [upgrading guide](https://möbius.dev/guide/upgrading).
+- **The previous major gets fixes for high and critical vulnerabilities for 6 months** after the next major is released, as a patch on its latest release. For `2.x`, that period ends on 23 June 2027 (3.0.0 was released on 23 December 2026). For `1.x`, it ended in November 2025.
 - **Security comes before the deprecation grace period.** If a vulnerability can't be fixed without breaking an API, the fix may change or remove it in a patch or minor release instead of waiting for a major. The change is kept as small as possible, and the advisory and the release notes say what changed and why.
 
 To get a fix, upgrade to the newest release of your major.
@@ -42,7 +43,7 @@ What you can rely on:
 
 What you can't rely on:
 
-- **The default color names source.** Without `colorNames`, `Moebius()` fetches names from `https://color-names.herokuapp.com/v1/`, a third-party service that is deprecated, and logs a warning once. Pass your own names to avoid it; 3.0 stops using it ([#184](https://github.com/phun-ky/moebius/issues/184)).
+- **The default color names source.** Without `colorNames`, `Moebius()` fetches names from `https://color-names.herokuapp.com/v1/`, a third-party service that is deprecated, and logs a warning once. Pass your own names to avoid it; 3.1 stops using it ([#184](https://github.com/phun-ky/moebius/issues/184)).
 - **A timeout.** The color names request has no timeout, so `Moebius()` waits as long as the server does.
 - **Checked colors.** Colors are parsed by `chroma-js`: an invalid color string throws its `Error`, `null` and `undefined` throw a `TypeError` from inside the library, and numbers are accepted as colors (`42` is `#00002a`). Check colors that come from users before passing them in.
 - **Unpredictable randomness.** Random colors, shuffles and SVG element IDs use `Math.random`, which is not cryptographically secure. Don't use them for anything secret.

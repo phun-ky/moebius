@@ -1,0 +1,87 @@
+# Upgrading
+
+## From 2.x to 3.0
+
+Möbius 3.0.0 was released on 23 December 2026. It has one breaking change:
+the libraries Möbius uses at runtime are installed with it instead of being
+bundled into `dist/moebius.js`. The API is unchanged.
+
+### With a bundler or in Node.js
+
+Nothing changes in your code. Upgrade:
+
+```shell
+npm i --save @phun-ky/moebius@3
+```
+
+npm now installs `chroma-js` and `@phun-ky/typeof` along with Möbius. Your
+`npm audit`, Dependabot and SBOM tools see them, their fixes reach you without
+waiting for a Möbius release, and an app that also uses `chroma-js` ships one
+copy of it instead of two.
+
+### In the browser without a bundler
+
+In 2.x, `dist/moebius.js` had no imports, so a page could load it straight
+from `node_modules`:
+
+```html
+<!-- 2.x -->
+<script type="module">
+  import Moebius from '/node_modules/@phun-ky/moebius/dist/moebius.js';
+</script>
+```
+
+In 3.0 it imports `chroma-js` and `@phun-ky/typeof` by name, and the browser
+needs to be told where they are. Use an import map:
+
+```html
+<!-- 3.0 -->
+<script type="importmap">
+  {
+    "imports": {
+      "@phun-ky/moebius": "/node_modules/@phun-ky/moebius/dist/moebius.js",
+      "chroma-js": "/node_modules/chroma-js/index.js",
+      "@phun-ky/typeof": "/node_modules/@phun-ky/typeof/dist/typeof.js"
+    }
+  }
+</script>
+<script type="module">
+  import Moebius from '@phun-ky/moebius';
+</script>
+```
+
+Or load Möbius from a CDN that resolves the imports for you:
+
+```html
+<script type="module">
+  import Moebius from 'https://esm.sh/@phun-ky/moebius@3';
+  // or 'https://cdn.jsdelivr.net/npm/@phun-ky/moebius@3/+esm'
+</script>
+```
+
+### Licence notices
+
+`dist/THIRD_PARTY_LICENSES.txt` is no longer published. It listed the
+licences of the bundled libraries; they are now installed packages that carry
+their own licences, which licence checkers pick up from `node_modules`.
+
+### What's not changing
+
+- Every export, option and return value is the same as in 2.3.
+- Color names: Möbius now matches the nearest color name with its own code
+  instead of the `nearest-color` package. Property tests check that it picks
+  the same name as `nearest-color` for any list of names and any color.
+- Requirements: ES modules, Node.js 22.9.0 or newer.
+
+### Deprecated
+
+Calling `Moebius()` without `colorNames` still fetches names from a
+third-party service and logs a warning. Pass `colorNames` now; see
+[Color names](./usage/#color-names). The default fetch stops in 3.1
+([#184](https://github.com/phun-ky/moebius/issues/184)).
+
+### Getting help
+
+Open an [issue](https://github.com/phun-ky/moebius/issues). The full list of
+changes is in the
+[changelog](https://github.com/phun-ky/moebius/blob/main/CHANGELOG.md).
