@@ -77,22 +77,20 @@ throws an `Error`.
 
 ### Getting a list of color names
 
-Möbius ships no names. [color-name-list](https://github.com/meodai/color-names)
-(MIT) has about 32,000 names in the `[{ name, hex }]` shape `colorNames`
-takes, and a "best of" list of 5,000 (200 kB). Fetch a list and pass it
-to `Moebius()`:
+Möbius ships no names. The [Color Name API](https://github.com/meodai/color-name-api)
+serves the full [color-name-list](https://github.com/meodai/color-names) (MIT),
+about 32,000 names, at `https://api.color.pizza/v1/`: about 3.3 MB gzipped.
+`colorNames` takes its `{ colors: [...] }` response as is. Fetch the list and
+pass it to `Moebius()`:
 
 ```ts
 import Moebius from '@phun-ky/moebius';
 
-const response = await fetch(
-  'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
-);
+const response = await fetch('https://api.color.pizza/v1/');
 
 if (!response.ok) throw new Error(`Color names: ${response.status}`);
 
-const colorNames: { name: string; hex: string }[] = await response.json();
-const { MoebiusColor } = await Moebius({ colorNames });
+const { MoebiusColor } = await Moebius({ colorNames: await response.json() });
 
 console.log(new MoebiusColor('#ff9900').name);
 ```
@@ -101,14 +99,13 @@ Or pass the URL, and `Moebius()` fetches and checks the list itself:
 
 ```ts
 const { MoebiusColor } = await Moebius({
-  colorNames:
-    'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
+  colorNames: 'https://api.color.pizza/v1/'
 });
 ```
 
-To avoid a request at run time, copy the JSON file into your app and serve it,
-as with `'/colornames.json'` above, or install `color-name-list` from npm and
-pass its `colornames` export.
+To avoid a request to the API at run time, save the list into your app and
+serve it, as with `'/colornames.json'` above, or install `color-name-list` from
+npm and pass its `colornames` export.
 
 ## Palettes
 
