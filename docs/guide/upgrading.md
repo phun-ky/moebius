@@ -31,9 +31,7 @@ import Moebius from '@phun-ky/moebius';
 // const { MoebiusColor } = await Moebius();
 
 // 3.1: fetch a list and pass it
-const response = await fetch(
-  'https://cdn.jsdelivr.net/npm/color-name-list@14/dist/colornames.bestof.json'
-);
+const response = await fetch('https://api.color.pizza/v1/');
 
 if (!response.ok) throw new Error(`Color names: ${response.status}`);
 
